@@ -1,0 +1,7 @@
+{
+  "name": "Steam Artwork Saver",
+  "author": "V",
+  "flags": [],
+  "api_version": 1,
+  "publish": {"tags": ["artwork", "screenshots", "utility"], "description": "Save selected Steam Community images from Gaming Mode."}
+}
